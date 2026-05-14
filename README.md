@@ -34,7 +34,7 @@ file-sharing/
 ### 1️⃣ Clone or Download Project
 
 ```bash
-git clone your-repo-link
+git clone https://github.com/yogeshkumarsaini/File-Sharing-System.git
 ```
 
 ### 2️⃣ Move Project Folder
